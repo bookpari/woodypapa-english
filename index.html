@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E1">
+<title>아빠엄마와 함께하는 우리아이 생활영어 100일 — 원어민 음성 100일</title>
+<meta name="description" content="아빠엄마와 함께하는 우리아이 생활영어 100일 (지은이 우디파파). DAY 001부터 100까지 원어민 음성을 휴대폰에서 바로 들어 보세요.">
+<style>
+:root{--bg:#FFF8E1;--card:#FFFDF7;--ink:#352E24;--body:#4B4236;--muted:#8D8069;--line:#EFE2C4;--green:#1E5C46;--green-soft:#E8F1EB;--coral:#E8572D;--coral-soft:#FDEBE3;--gold:#F2C14E;--track:#F1E5C8;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;color:var(--body);background:linear-gradient(180deg,#FFF8E1 0%,#FFF2D3 55%,#FFF8E1 100%);min-height:100vh;line-height:1.6;font-size:16px;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.wrap{max-width:600px;margin:0 auto;padding:14px 16px 24px}
+.hero{background:linear-gradient(160deg,#FFFDF7 0%,#FFF4D6 100%);border:1.5px solid var(--line);border-radius:24px;padding:20px 18px 18px;box-shadow:0 4px 0 rgba(53,46,36,.06);text-align:center;margin-bottom:14px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--gold),var(--coral) 55%,var(--green))}
+.eyebrow{margin:6px 0 8px;font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--coral)}
+.hero h1{margin:0;font-size:25px;line-height:1.32;color:var(--ink);font-weight:800;letter-spacing:-.02em}
+.hero h1 .hl{color:var(--green)}
+.hero-sub{display:inline-block;margin:12px 0 0;font-size:13.5px;font-weight:800;color:var(--green);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:5px 14px}
+.byline{margin:10px 0 0;font-size:13px;color:var(--muted);font-weight:700}
+.resume{display:flex;align-items:center;justify-content:space-between;gap:10px;text-decoration:none;background:var(--coral);color:#fff;border-radius:18px;padding:13px 16px;margin-bottom:14px;box-shadow:0 4px 0 #C4441F}
+.resume[hidden]{display:none}
+.resume small{display:block;font-size:11.5px;font-weight:700;opacity:.9;letter-spacing:.03em}
+.resume b{font-size:15.5px;font-weight:800}
+.resume .arrow{font-size:20px;font-weight:800}
+/* 파트 필터 */
+.chips{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1.5px solid var(--line);background:var(--card);color:var(--green);border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:800;font-family:inherit;cursor:pointer;line-height:1.2}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+/* 파트 아코디언 */
+details.part{background:var(--card);border:1.5px solid var(--line);border-radius:20px;margin-bottom:12px;box-shadow:0 3px 0 rgba(53,46,36,.05);overflow:hidden}
+details.part summary{list-style:none;cursor:pointer;padding:15px 16px;display:flex;align-items:center;gap:10px}
+details.part summary::-webkit-details-marker{display:none}
+.p-num{flex:0 0 auto;background:var(--gold);color:var(--ink);font-weight:800;font-size:12px;border-radius:8px;padding:3px 9px;letter-spacing:.02em}
+.p-ttl{flex:1;min-width:0}
+.p-ttl b{display:block;color:var(--ink);font-size:16px;font-weight:800;letter-spacing:-.01em}
+.p-ttl small{display:block;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.02em}
+.caret{flex:0 0 auto;width:22px;height:22px;color:var(--muted);transition:transform .15s}
+details.part[open] .caret{transform:rotate(180deg)}
+.p-desc{margin:0;padding:0 16px 12px;font-size:12.5px;color:var(--muted);line-height:1.65;border-bottom:1.5px dashed var(--line)}
+.day-list{padding:6px 8px 10px}
+.day-row{display:flex;align-items:center;gap:11px;text-decoration:none;padding:9px 12px 9px 10px;border-radius:13px}
+.day-row:active,.day-row:hover{background:#FFF4D6}
+.day-row .num{flex:0 0 auto;width:42px;text-align:center;font-weight:800;font-size:12.5px;color:var(--green);background:var(--green-soft);border-radius:8px;padding:3px 0;font-variant-numeric:tabular-nums}
+.day-row .tt{flex:1;min-width:0}
+.day-row .tt b{display:block;color:var(--ink);font-size:15.5px;font-weight:800;line-height:1.35}
+.day-row .tt small{display:block;color:var(--muted);font-size:12.5px;font-weight:700}
+.day-row .go{flex:0 0 auto;color:var(--coral);font-size:12px;font-weight:800;border:1.5px solid var(--coral);border-radius:999px;padding:2px 8px}
+/* DAY 바로가기 그리드 */
+.jump{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:15px 14px 14px;box-shadow:0 3px 0 rgba(53,46,36,.05);margin-bottom:14px}
+.jump h2{margin:0 2px 10px;font-size:15.5px;color:var(--ink);font-weight:800;display:flex;align-items:baseline;gap:8px}
+.jump h2 span{font-size:10.5px;letter-spacing:.09em;color:var(--muted);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:6px}
+.grid a{display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;font-size:12.5px;color:var(--green);background:#FFF4D6;border:1.5px solid #F0E2BF;border-radius:10px;padding:8px 0;font-variant-numeric:tabular-nums;line-height:1.2}
+.grid a:active,.grid a:hover{background:var(--coral);border-color:var(--coral);color:#fff}
+.grid a.p1{background:var(--green-soft);border-color:#CFE2D6}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:6px 16px 30px;line-height:1.7}
+footer b{color:var(--green);font-weight:800}
+a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">FAMILY ENGLISH WORKBOOK · 100 DAYS</p>
+    <h1>아빠엄마와 함께하는<br><span class="hl">우리아이 생활영어</span> 100일</h1>
+    <p class="hero-sub">하루 5분 · 100일 가족 대화 필사노트</p>
+    <p class="byline">지은이 우디파파</p>
+  </section>
+
+  <a id="resume" class="resume" href="#" hidden>
+    <span><small>이어서 듣기</small><b id="resumeTitle"></b></span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+
+  <div class="chips" role="group" aria-label="파트 선택">
+    <button type="button" class="chip on" data-part="all" aria-pressed="true">전체</button>
+    <button type="button" class="chip" data-part="1" aria-pressed="false">Part 1 · 아침·등원</button>
+    <button type="button" class="chip" data-part="2" aria-pressed="false">Part 2 · 집안·놀이</button>
+    <button type="button" class="chip" data-part="3" aria-pressed="false">Part 3 · 식사·외출</button>
+    <button type="button" class="chip" data-part="4" aria-pressed="false">Part 4 · 감정·예절</button>
+    <button type="button" class="chip" data-part="5" aria-pressed="false">Part 5 · 저녁·잠자리</button>
+  </div>
+
+  <details class="part" id="part1" data-part="1" open>
+    <summary><span class="p-num">Part 1</span><span class="p-ttl"><b>아침·등원 루틴</b><small>Morning &amp; School Routine</small></span><svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+    <p class="p-desc">눈을 뜨는 순간부터 학교 문 앞에서 손을 흔들 때까지, 아침 하루를 영어로 함께 시작해요. 세수하고, 옷 입고, 가방을 챙기며 자연스럽게 입에서 나오는 짧은 문장들입니다.</p>
+    <div class="day-list">
+        <a class="day-row" href="day001.html" data-day="1" data-title="아침 인사"><span class="num">001</span><span class="tt"><b>아침 인사</b><small>Morning Routine</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day002.html" data-day="2" data-title="기상 시간"><span class="num">002</span><span class="tt"><b>기상 시간</b><small>Time to Wake Up</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day003.html" data-day="3" data-title="이불 정리"><span class="num">003</span><span class="tt"><b>이불 정리</b><small>Making the Bed</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day004.html" data-day="4" data-title="세수하기"><span class="num">004</span><span class="tt"><b>세수하기</b><small>Washing Up</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day005.html" data-day="5" data-title="양치하기"><span class="num">005</span><span class="tt"><b>양치하기</b><small>Brushing Teeth</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day006.html" data-day="6" data-title="옷 입기"><span class="num">006</span><span class="tt"><b>옷 입기</b><small>Getting Dressed</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day007.html" data-day="7" data-title="머리 빗기"><span class="num">007</span><span class="tt"><b>머리 빗기</b><small>Brushing Hair</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day008.html" data-day="8" data-title="양말과 신발"><span class="num">008</span><span class="tt"><b>양말과 신발</b><small>Socks and Shoes</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day009.html" data-day="9" data-title="가방 싸기"><span class="num">009</span><span class="tt"><b>가방 싸기</b><small>Packing My Bag</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day010.html" data-day="10" data-title="준비물 점검"><span class="num">010</span><span class="tt"><b>준비물 점검</b><small>Checking My Things</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day011.html" data-day="11" data-title="다녀오겠습니다"><span class="num">011</span><span class="tt"><b>다녀오겠습니다</b><small>Saying Good-bye</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day012.html" data-day="12" data-title="늦었어요!"><span class="num">012</span><span class="tt"><b>늦었어요!</b><small>Hurry, We’re Late!</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day013.html" data-day="13" data-title="엘리베이터"><span class="num">013</span><span class="tt"><b>엘리베이터</b><small>In the Elevator</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day014.html" data-day="14" data-title="오늘의 날씨"><span class="num">014</span><span class="tt"><b>오늘의 날씨</b><small>Today’s Weather</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day015.html" data-day="15" data-title="횡단보도"><span class="num">015</span><span class="tt"><b>횡단보도</b><small>Crossing the Street</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day016.html" data-day="16" data-title="학교 앞에서"><span class="num">016</span><span class="tt"><b>학교 앞에서</b><small>At the School Gate</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day017.html" data-day="17" data-title="아침 스트레칭"><span class="num">017</span><span class="tt"><b>아침 스트레칭</b><small>Morning Stretch</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day018.html" data-day="18" data-title="오늘의 목표"><span class="num">018</span><span class="tt"><b>오늘의 목표</b><small>My Goal Today</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day019.html" data-day="19" data-title="좋은 하루 보내!"><span class="num">019</span><span class="tt"><b>좋은 하루 보내!</b><small>Have a Great Day</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day020.html" data-day="20" data-title="아침 정리"><span class="num">020</span><span class="tt"><b>아침 정리</b><small>Morning Cleanup</small></span><span class="go" aria-hidden="true">▶</span></a>
+    </div>
+  </details>
+
+  <details class="part" id="part2" data-part="2">
+    <summary><span class="p-num">Part 2</span><span class="p-ttl"><b>집안·놀이·생활</b><small>Home, Play &amp; Daily Life</small></span><svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+    <p class="p-desc">장난감을 정리하고, 그림을 그리고, 숙제를 하고, 강아지 밥을 주는 집 안에서의 하루. 놀면서 쓰는 말이 가장 오래 남아요. 오늘 배운 문장으로 우리 집 안을 영어로 채워 보세요.</p>
+    <div class="day-list">
+        <a class="day-row" href="day021.html" data-day="21" data-title="장난감 정리"><span class="num">021</span><span class="tt"><b>장난감 정리</b><small>Toy Cleanup</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day022.html" data-day="22" data-title="블록 놀이"><span class="num">022</span><span class="tt"><b>블록 놀이</b><small>Building Blocks</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day023.html" data-day="23" data-title="그림 그리기"><span class="num">023</span><span class="tt"><b>그림 그리기</b><small>Drawing Together</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day024.html" data-day="24" data-title="책 읽기"><span class="num">024</span><span class="tt"><b>책 읽기</b><small>Story Time</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day025.html" data-day="25" data-title="역할놀이"><span class="num">025</span><span class="tt"><b>역할놀이</b><small>Let’s Play House</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day026.html" data-day="26" data-title="숨바꼭질"><span class="num">026</span><span class="tt"><b>숨바꼭질</b><small>Hide and Seek</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day027.html" data-day="27" data-title="퍼즐 맞추기"><span class="num">027</span><span class="tt"><b>퍼즐 맞추기</b><small>Puzzle Time</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day028.html" data-day="28" data-title="보드게임"><span class="num">028</span><span class="tt"><b>보드게임</b><small>Board Game</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day029.html" data-day="29" data-title="숙제 시작"><span class="num">029</span><span class="tt"><b>숙제 시작</b><small>Homework Time</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day030.html" data-day="30" data-title="어려운 숙제"><span class="num">030</span><span class="tt"><b>어려운 숙제</b><small>Asking for Help</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day031.html" data-day="31" data-title="책가방 정리"><span class="num">031</span><span class="tt"><b>책가방 정리</b><small>Unpacking the Bag</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day032.html" data-day="32" data-title="작은 심부름"><span class="num">032</span><span class="tt"><b>작은 심부름</b><small>A Little Errand</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day033.html" data-day="33" data-title="전화 받기"><span class="num">033</span><span class="tt"><b>전화 받기</b><small>Answering the Phone</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day034.html" data-day="34" data-title="전화 통화 예절"><span class="num">034</span><span class="tt"><b>전화 통화 예절</b><small>On the Phone</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day035.html" data-day="35" data-title="스크린 타임"><span class="num">035</span><span class="tt"><b>스크린 타임</b><small>Screen Time</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day036.html" data-day="36" data-title="강아지 밥 주기"><span class="num">036</span><span class="tt"><b>강아지 밥 주기</b><small>Feeding the Pet</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day037.html" data-day="37" data-title="화분에 물 주기"><span class="num">037</span><span class="tt"><b>화분에 물 주기</b><small>Watering Plants</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day038.html" data-day="38" data-title="청소 돕기"><span class="num">038</span><span class="tt"><b>청소 돕기</b><small>Helping with Chores</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day039.html" data-day="39" data-title="분리수거"><span class="num">039</span><span class="tt"><b>분리수거</b><small>Taking Out the Trash</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day040.html" data-day="40" data-title="비 오는 날"><span class="num">040</span><span class="tt"><b>비 오는 날</b><small>Rainy Day at Home</small></span><span class="go" aria-hidden="true">▶</span></a>
+    </div>
+  </details>
+
+  <details class="part" id="part3" data-part="3">
+    <summary><span class="p-num">Part 3</span><span class="p-ttl"><b>식사·간식·외출</b><small>Meals, Snacks &amp; Outings</small></span><svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+    <p class="p-desc">상을 차리고, 한입 더 먹어 보고, 마트와 카페, 공원과 버스, 그리고 병원까지. 집 밖으로 나서는 순간마다 만나는 살아 있는 생활영어를 담았습니다.</p>
+    <div class="day-list">
+        <a class="day-row" href="day041.html" data-day="41" data-title="저녁 준비 돕기"><span class="num">041</span><span class="tt"><b>저녁 준비 돕기</b><small>Setting the Table</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day042.html" data-day="42" data-title="식사 예절"><span class="num">042</span><span class="tt"><b>식사 예절</b><small>Table Manners</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day043.html" data-day="43" data-title="편식"><span class="num">043</span><span class="tt"><b>편식</b><small>Trying New Food</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day044.html" data-day="44" data-title="잘 먹었어요!"><span class="num">044</span><span class="tt"><b>잘 먹었어요!</b><small>All Done Eating</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day045.html" data-day="45" data-title="물 마시기"><span class="num">045</span><span class="tt"><b>물 마시기</b><small>Drinking Water</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day046.html" data-day="46" data-title="간식 시간"><span class="num">046</span><span class="tt"><b>간식 시간</b><small>Snack Time</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day047.html" data-day="47" data-title="설거지 돕기"><span class="num">047</span><span class="tt"><b>설거지 돕기</b><small>Doing the Dishes</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day048.html" data-day="48" data-title="장보기 목록"><span class="num">048</span><span class="tt"><b>장보기 목록</b><small>Shopping List</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day049.html" data-day="49" data-title="마트에서"><span class="num">049</span><span class="tt"><b>마트에서</b><small>At the Supermarket</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day050.html" data-day="50" data-title="계산하기"><span class="num">050</span><span class="tt"><b>계산하기</b><small>At the Checkout</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day051.html" data-day="51" data-title="카페에서"><span class="num">051</span><span class="tt"><b>카페에서</b><small>At the Café</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day052.html" data-day="52" data-title="공원 산책"><span class="num">052</span><span class="tt"><b>공원 산책</b><small>At the Park</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day053.html" data-day="53" data-title="미끄럼틀"><span class="num">053</span><span class="tt"><b>미끄럼틀</b><small>On the Slide</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day054.html" data-day="54" data-title="그네"><span class="num">054</span><span class="tt"><b>그네</b><small>On the Swing</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day055.html" data-day="55" data-title="버스 타기"><span class="num">055</span><span class="tt"><b>버스 타기</b><small>On the Bus</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day056.html" data-day="56" data-title="차 안에서"><span class="num">056</span><span class="tt"><b>차 안에서</b><small>In the Car</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day057.html" data-day="57" data-title="병원 접수"><span class="num">057</span><span class="tt"><b>병원 접수</b><small>At the Clinic</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day058.html" data-day="58" data-title="진찰과 처방"><span class="num">058</span><span class="tt"><b>진찰과 처방</b><small>At the Doctor’s</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day059.html" data-day="59" data-title="약국에서"><span class="num">059</span><span class="tt"><b>약국에서</b><small>At the Pharmacy</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day060.html" data-day="60" data-title="손 씻기"><span class="num">060</span><span class="tt"><b>손 씻기</b><small>Washing Hands</small></span><span class="go" aria-hidden="true">▶</span></a>
+    </div>
+  </details>
+
+  <details class="part" id="part4" data-part="4">
+    <summary><span class="p-num">Part 4</span><span class="p-ttl"><b>감정·예절·칭찬</b><small>Feelings, Manners &amp; Praise</small></span><svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+    <p class="p-desc">고맙다, 미안하다, 속상하다, 자랑스럽다. 마음을 말로 표현하고 서로를 다독이는 문장들을 모았습니다. 영어 이전에 마음이 자라는 대화들입니다.</p>
+    <div class="day-list">
+        <a class="day-row" href="day061.html" data-day="61" data-title="고마워"><span class="num">061</span><span class="tt"><b>고마워</b><small>Thank You</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day062.html" data-day="62" data-title="미안해"><span class="num">062</span><span class="tt"><b>미안해</b><small>I’m Sorry</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day063.html" data-day="63" data-title="괜찮아"><span class="num">063</span><span class="tt"><b>괜찮아</b><small>It’s Okay</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day064.html" data-day="64" data-title="속상할 때"><span class="num">064</span><span class="tt"><b>속상할 때</b><small>Comforting Words</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day065.html" data-day="65" data-title="화가 났어요"><span class="num">065</span><span class="tt"><b>화가 났어요</b><small>When I’m Angry</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day066.html" data-day="66" data-title="숨 고르기"><span class="num">066</span><span class="tt"><b>숨 고르기</b><small>Take a Deep Breath</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day067.html" data-day="67" data-title="너는 할 수 있어"><span class="num">067</span><span class="tt"><b>너는 할 수 있어</b><small>You Can Do It!</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day068.html" data-day="68" data-title="잘했어요!"><span class="num">068</span><span class="tt"><b>잘했어요!</b><small>Good Job!</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day069.html" data-day="69" data-title="순서 지키기"><span class="num">069</span><span class="tt"><b>순서 지키기</b><small>Taking Turns</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day070.html" data-day="70" data-title="양보해요"><span class="num">070</span><span class="tt"><b>양보해요</b><small>After You</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day071.html" data-day="71" data-title="약속"><span class="num">071</span><span class="tt"><b>약속</b><small>Keeping a Promise</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day072.html" data-day="72" data-title="솔직하게 말해요"><span class="num">072</span><span class="tt"><b>솔직하게 말해요</b><small>Tell the Truth</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day073.html" data-day="73" data-title="실수했을 때"><span class="num">073</span><span class="tt"><b>실수했을 때</b><small>Try Again</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day074.html" data-day="74" data-title="오늘 어땠어?"><span class="num">074</span><span class="tt"><b>오늘 어땠어?</b><small>How Was Your Day?</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day075.html" data-day="75" data-title="친구와 화해"><span class="num">075</span><span class="tt"><b>친구와 화해</b><small>Making Up</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day076.html" data-day="76" data-title="용기 내서 발표"><span class="num">076</span><span class="tt"><b>용기 내서 발표</b><small>Be Brave</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day077.html" data-day="77" data-title="걱정될 때"><span class="num">077</span><span class="tt"><b>걱정될 때</b><small>Don’t Worry</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day078.html" data-day="78" data-title="자랑스러워"><span class="num">078</span><span class="tt"><b>자랑스러워</b><small>I’m Proud of You</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day079.html" data-day="79" data-title="마음을 말해요"><span class="num">079</span><span class="tt"><b>마음을 말해요</b><small>Sharing Feelings</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day080.html" data-day="80" data-title="칭찬 한마디"><span class="num">080</span><span class="tt"><b>칭찬 한마디</b><small>A Kind Compliment</small></span><span class="go" aria-hidden="true">▶</span></a>
+    </div>
+  </details>
+
+  <details class="part" id="part5" data-part="5">
+    <summary><span class="p-num">Part 5</span><span class="p-ttl"><b>저녁·잠자리·주말</b><small>Evenings &amp; Weekends</small></span><svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+    <p class="p-desc">다녀왔어, 목욕, 몸을 말리고 잠자리 동화, 안아 줘, 잘 자. 그리고 소풍과 캠핑, 생일과 첫눈까지. 하루의 끝과 주말을 다정한 영어로 채우며 100일을 마무리해요.</p>
+    <div class="day-list">
+        <a class="day-row" href="day081.html" data-day="81" data-title="어서 와!"><span class="num">081</span><span class="tt"><b>어서 와!</b><small>Welcome Home</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day082.html" data-day="82" data-title="오늘의 하이라이트"><span class="num">082</span><span class="tt"><b>오늘의 하이라이트</b><small>The Best Part</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day083.html" data-day="83" data-title="목욕 시간"><span class="num">083</span><span class="tt"><b>목욕 시간</b><small>Bath Time</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day084.html" data-day="84" data-title="머리 감기"><span class="num">084</span><span class="tt"><b>머리 감기</b><small>Washing Hair</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day085.html" data-day="85" data-title="몸을 말려요"><span class="num">085</span><span class="tt"><b>몸을 말려요</b><small>Drying Off</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day086.html" data-day="86" data-title="잠옷 입기"><span class="num">086</span><span class="tt"><b>잠옷 입기</b><small>Pajama Time</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day087.html" data-day="87" data-title="이 닦고 자자"><span class="num">087</span><span class="tt"><b>이 닦고 자자</b><small>Brush and Bed</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day088.html" data-day="88" data-title="잠자리 책 읽기"><span class="num">088</span><span class="tt"><b>잠자리 책 읽기</b><small>Bedtime Story</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day089.html" data-day="89" data-title="내일의 계획"><span class="num">089</span><span class="tt"><b>내일의 계획</b><small>Tomorrow’s Plan</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day090.html" data-day="90" data-title="꿈나라로"><span class="num">090</span><span class="tt"><b>꿈나라로</b><small>Sweet Dreams</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day091.html" data-day="91" data-title="사랑해"><span class="num">091</span><span class="tt"><b>사랑해</b><small>I Love You</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day092.html" data-day="92" data-title="안아 줘"><span class="num">092</span><span class="tt"><b>안아 줘</b><small>One More Hug</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day093.html" data-day="93" data-title="무섭지 않아?"><span class="num">093</span><span class="tt"><b>무섭지 않아?</b><small>Don’t Be Scared</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day094.html" data-day="94" data-title="내일 또 만나"><span class="num">094</span><span class="tt"><b>내일 또 만나</b><small>See You Tomorrow</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day095.html" data-day="95" data-title="주말 아침"><span class="num">095</span><span class="tt"><b>주말 아침</b><small>Weekend Morning</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day096.html" data-day="96" data-title="소풍 도시락"><span class="num">096</span><span class="tt"><b>소풍 도시락</b><small>Picnic Day</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day097.html" data-day="97" data-title="캠핑"><span class="num">097</span><span class="tt"><b>캠핑</b><small>Family Camping</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day098.html" data-day="98" data-title="생일 축하"><span class="num">098</span><span class="tt"><b>생일 축하</b><small>Happy Birthday</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day099.html" data-day="99" data-title="첫눈이 왔어요"><span class="num">099</span><span class="tt"><b>첫눈이 왔어요</b><small>First Snow</small></span><span class="go" aria-hidden="true">▶</span></a>
+        <a class="day-row" href="day100.html" data-day="100" data-title="100일 완주!"><span class="num">100</span><span class="tt"><b>100일 완주!</b><small>We Did It!</small></span><span class="go" aria-hidden="true">▶</span></a>
+    </div>
+  </details>
+
+  <section class="jump" aria-label="DAY 바로가기">
+    <h2>DAY 001~100 바로가기 <span>QUICK JUMP</span></h2>
+    <div class="grid">
+      <a href="day001.html" class="p1">001</a>
+      <a href="day002.html" class="p1">002</a>
+      <a href="day003.html" class="p1">003</a>
+      <a href="day004.html" class="p1">004</a>
+      <a href="day005.html" class="p1">005</a>
+      <a href="day006.html" class="p1">006</a>
+      <a href="day007.html" class="p1">007</a>
+      <a href="day008.html" class="p1">008</a>
+      <a href="day009.html" class="p1">009</a>
+      <a href="day010.html" class="p1">010</a>
+      <a href="day011.html" class="p1">011</a>
+      <a href="day012.html" class="p1">012</a>
+      <a href="day013.html" class="p1">013</a>
+      <a href="day014.html" class="p1">014</a>
+      <a href="day015.html" class="p1">015</a>
+      <a href="day016.html" class="p1">016</a>
+      <a href="day017.html" class="p1">017</a>
+      <a href="day018.html" class="p1">018</a>
+      <a href="day019.html" class="p1">019</a>
+      <a href="day020.html" class="p1">020</a>
+      <a href="day021.html">021</a>
+      <a href="day022.html">022</a>
+      <a href="day023.html">023</a>
+      <a href="day024.html">024</a>
+      <a href="day025.html">025</a>
+      <a href="day026.html">026</a>
+      <a href="day027.html">027</a>
+      <a href="day028.html">028</a>
+      <a href="day029.html">029</a>
+      <a href="day030.html">030</a>
+      <a href="day031.html">031</a>
+      <a href="day032.html">032</a>
+      <a href="day033.html">033</a>
+      <a href="day034.html">034</a>
+      <a href="day035.html">035</a>
+      <a href="day036.html">036</a>
+      <a href="day037.html">037</a>
+      <a href="day038.html">038</a>
+      <a href="day039.html">039</a>
+      <a href="day040.html">040</a>
+      <a href="day041.html">041</a>
+      <a href="day042.html">042</a>
+      <a href="day043.html">043</a>
+      <a href="day044.html">044</a>
+      <a href="day045.html">045</a>
+      <a href="day046.html">046</a>
+      <a href="day047.html">047</a>
+      <a href="day048.html">048</a>
+      <a href="day049.html">049</a>
+      <a href="day050.html">050</a>
+      <a href="day051.html">051</a>
+      <a href="day052.html">052</a>
+      <a href="day053.html">053</a>
+      <a href="day054.html">054</a>
+      <a href="day055.html">055</a>
+      <a href="day056.html">056</a>
+      <a href="day057.html">057</a>
+      <a href="day058.html">058</a>
+      <a href="day059.html">059</a>
+      <a href="day060.html">060</a>
+      <a href="day061.html">061</a>
+      <a href="day062.html">062</a>
+      <a href="day063.html">063</a>
+      <a href="day064.html">064</a>
+      <a href="day065.html">065</a>
+      <a href="day066.html">066</a>
+      <a href="day067.html">067</a>
+      <a href="day068.html">068</a>
+      <a href="day069.html">069</a>
+      <a href="day070.html">070</a>
+      <a href="day071.html">071</a>
+      <a href="day072.html">072</a>
+      <a href="day073.html">073</a>
+      <a href="day074.html">074</a>
+      <a href="day075.html">075</a>
+      <a href="day076.html">076</a>
+      <a href="day077.html">077</a>
+      <a href="day078.html">078</a>
+      <a href="day079.html">079</a>
+      <a href="day080.html">080</a>
+      <a href="day081.html">081</a>
+      <a href="day082.html">082</a>
+      <a href="day083.html">083</a>
+      <a href="day084.html">084</a>
+      <a href="day085.html">085</a>
+      <a href="day086.html">086</a>
+      <a href="day087.html">087</a>
+      <a href="day088.html">088</a>
+      <a href="day089.html">089</a>
+      <a href="day090.html">090</a>
+      <a href="day091.html">091</a>
+      <a href="day092.html">092</a>
+      <a href="day093.html">093</a>
+      <a href="day094.html">094</a>
+      <a href="day095.html">095</a>
+      <a href="day096.html">096</a>
+      <a href="day097.html">097</a>
+      <a href="day098.html">098</a>
+      <a href="day099.html">099</a>
+      <a href="day100.html">100</a>
+    </div>
+  </section>
+</main>
+<footer><b>아빠엄마와 함께하는 우리아이 생활영어 100일</b> · 지은이 우디파파<br>휴대폰 카메라로 책의 QR을 찍어도 그날의 음성 페이지로 바로 열려요.</footer>
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip'), secs=document.querySelectorAll('details.part');
+  function apply(p){
+    chips.forEach(function(x){ var on=x.getAttribute('data-part')===p; x.classList.toggle('on',on); x.setAttribute('aria-pressed', on?'true':'false'); });
+    secs.forEach(function(s){
+      var show=(p==='all'||s.getAttribute('data-part')===p);
+      s.style.display=show?'':'none';
+      if(show && p!=='all') s.open=true;
+    });
+  }
+  chips.forEach(function(c){ c.addEventListener('click', function(){ var p=c.getAttribute('data-part'); apply(p); if(p==='all'){ secs.forEach(function(s){ if(s.getAttribute('data-part')==='1') s.open=true; }); } }); });
+  try{
+    var d=localStorage.getItem('wp_last_day');
+    if(d){
+      var row=document.querySelector('.day-row[data-day="'+d+'"]');
+      if(row){ var r=document.getElementById('resume'); r.href=row.getAttribute('href'); document.getElementById('resumeTitle').textContent='DAY '+('00'+d).slice(-3)+' '+row.getAttribute('data-title'); r.hidden=false; }
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

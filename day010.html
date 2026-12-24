@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E1">
+<title>DAY 010 · 준비물 점검 — 아빠엄마와 함께하는 우리아이 생활영어 100일</title>
+<meta name="description" content="DAY 010 준비물 점검 · Checking My Things — 원어민 음성을 듣고 오늘의 대화와 핵심 표현을 익혀 보세요.">
+<style>
+:root{--bg:#FFF8E1;--card:#FFFDF7;--ink:#352E24;--body:#4B4236;--muted:#8D8069;--line:#EFE2C4;--green:#1E5C46;--green-soft:#E8F1EB;--coral:#E8572D;--coral-soft:#FDEBE3;--gold:#F2C14E;--track:#F1E5C8;}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",sans-serif;color:var(--body);background:linear-gradient(180deg,#FFF8E1 0%,#FFF2D3 55%,#FFF8E1 100%);min-height:100vh;line-height:1.6;font-size:16px;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 24px}
+.topbar{display:flex;justify-content:space-between;align-items:center;max-width:560px;margin:0 auto;padding:14px 16px 4px;gap:10px}
+.topbar a{text-decoration:none;font-weight:800;color:var(--green);font-size:14.5px;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;box-shadow:0 2px 0 rgba(53,46,36,.06);white-space:nowrap}
+.topbar .brand{font-size:12.5px;color:var(--muted);font-weight:700;letter-spacing:-.01em;text-align:right}
+.badge-row{display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+.badge{background:var(--coral);color:#fff;font-weight:800;font-size:13px;letter-spacing:.06em;padding:4px 11px;border-radius:9px}
+.part-tag{background:var(--green-soft);color:var(--green);font-weight:800;font-size:12.5px;padding:4px 11px;border-radius:999px}
+.title{font-size:29px;line-height:1.25;margin:10px 0 2px;color:var(--ink);font-weight:800;letter-spacing:-.02em}
+.subtitle{margin:0 0 16px;color:var(--green);font-weight:800;font-size:17px;letter-spacing:.01em}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 3px 0 rgba(53,46,36,.05);margin-bottom:14px}
+.sec-h{display:flex;align-items:baseline;gap:8px;font-size:15.5px;margin:0 2px 10px;color:var(--ink);font-weight:800;letter-spacing:-.01em}
+.sec-h span{font-size:10.5px;letter-spacing:.09em;color:var(--muted);font-weight:800}
+/* 플레이어 */
+.player{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:16px 16px 14px;box-shadow:0 4px 0 rgba(53,46,36,.06);margin-bottom:16px}
+.player-top{display:flex;align-items:center;gap:14px}
+.play-btn{width:74px;height:74px;border-radius:50%;border:0;background:var(--coral);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 5px 0 #C4441F,0 8px 18px rgba(232,87,45,.28);flex:0 0 auto;transition:transform .08s;padding:0}
+.play-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #C4441F}
+.play-btn svg{width:30px;height:30px;display:block}
+.play-btn .i-pause{display:none}
+.play-btn.playing .i-play{display:none}
+.play-btn.playing .i-pause{display:block}
+.p-label{font-weight:800;color:var(--ink);font-size:16.5px;display:flex;align-items:center;gap:7px}
+.p-label svg{width:19px;height:19px;flex:0 0 auto}
+.p-time{color:var(--muted);font-variant-numeric:tabular-nums;font-weight:700;font-size:14px;margin-top:3px}
+.seek{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:99px;margin:16px 0 13px;background:linear-gradient(to right,var(--coral) 0%,var(--coral) var(--p,0%),var(--track) var(--p,0%),var(--track) 100%);outline:none;cursor:pointer;display:block}
+.seek::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--coral);box-shadow:0 2px 6px rgba(53,46,36,.22);cursor:pointer}
+.seek::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--coral);box-shadow:0 2px 6px rgba(53,46,36,.22);cursor:pointer}
+.player-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.seg{display:inline-flex;background:#F5EACC;border-radius:999px;padding:3px;gap:2px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:8px 12px;font-size:13.5px;font-weight:800;color:var(--muted);cursor:pointer;font-family:inherit;line-height:1.2}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--green);box-shadow:0 1px 4px rgba(53,46,36,.16)}
+.loop-btn{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:800;color:var(--body);cursor:pointer;font-family:inherit;line-height:1.2}
+.loop-btn.on{background:var(--green);border-color:var(--green);color:#fff}
+.mp3{display:block;text-align:center;margin-top:12px;padding-top:10px;border-top:1.5px dashed var(--line);font-size:12.5px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+/* 대화 말풍선 */
+.turns{display:flex;flex-direction:column;gap:10px}
+.turn{display:flex;flex-direction:column;max-width:88%}
+.turn.right{align-self:flex-end;align-items:flex-end}
+.role{font-size:10.5px;font-weight:800;letter-spacing:.05em;color:var(--green);margin:0 6px 3px}
+.turn.right .role{color:var(--coral)}
+.bub{background:#FDF4DD;border:1.5px solid #F0E2BF;border-radius:18px;border-top-left-radius:6px;padding:10px 13px}
+.turn.right .bub{background:var(--green-soft);border-color:#CFE2D6;border-radius:18px;border-top-right-radius:6px}
+.bub .en{margin:0;color:var(--ink);font-weight:700;font-size:16.5px;line-height:1.45}
+.bub .ko{margin:4px 0 0;color:var(--muted);font-size:13.5px}
+/* 핵심 표현 */
+.exprs{margin-bottom:14px}
+.expr{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:14px 16px 14px;box-shadow:0 3px 0 rgba(53,46,36,.05);margin-bottom:10px}
+.expr:last-child{margin-bottom:0}
+.ex-num{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;font-size:11.5px;padding:2px 9px;border-radius:7px;margin-bottom:6px}
+.expr h3{margin:0;color:var(--ink);font-size:19px;line-height:1.35;font-weight:800;letter-spacing:-.01em}
+.meaning{margin:2px 0 8px;color:var(--coral);font-weight:800;font-size:15px}
+.tip{margin:0;font-size:13.5px;color:var(--body);background:#FFF6DF;border-radius:12px;padding:9px 11px;line-height:1.6}
+.tip b{color:var(--green);font-size:11px;letter-spacing:.05em;margin-right:5px}
+/* 이전/목차/다음 */
+.daynav{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;margin:18px 0 6px}
+.nav-btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:800;font-size:14px;border-radius:15px;padding:13px 8px;background:var(--card);border:1.5px solid var(--line);color:var(--green);box-shadow:0 3px 0 rgba(53,46,36,.07);line-height:1.3}
+.nav-btn.home{background:var(--green);border-color:var(--green);color:#fff;padding:13px 16px;box-shadow:0 3px 0 #164534}
+.nav-btn.next{background:var(--coral);border-color:var(--coral);color:#fff;box-shadow:0 3px 0 #C4441F}
+.nav-btn.off{opacity:.35;pointer-events:none;box-shadow:none}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:8px 16px 30px;line-height:1.7}
+footer b{color:var(--green);font-weight:800}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+@media (max-width:360px){.title{font-size:25px}.play-btn{width:66px;height:66px}.bub .en{font-size:15.5px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html#part1">← 목차</a>
+  <span class="brand">아빠엄마와 함께하는 우리아이 생활영어 100일</span>
+</header>
+<main class="wrap">
+  <div class="badge-row">
+    <span class="badge">DAY 010</span>
+    <span class="part-tag">Part 1 · 아침·등원</span>
+  </div>
+  <h1 class="title">준비물 점검</h1>
+  <p class="subtitle">Checking My Things</p>
+
+  <section class="player" aria-label="원어민 음성 플레이어">
+    <div class="player-top">
+      <button type="button" id="playBtn" class="play-btn" aria-label="재생">
+        <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.06-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+      </button>
+      <div class="player-info">
+        <div class="p-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#1E5C46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 14v-2a8 8 0 0 1 16 0v2M4 14a2 2 0 0 1 2-2h1v6H6a2 2 0 0 1-2-2v-2zm16 0a2 2 0 0 0-2-2h-1v6h1a2 2 0 0 0 2-2v-2z"/></svg>원어민 음성 듣기</div>
+        <div class="p-time"><span id="cur">0:00</span> / <span id="dur">0:00</span></div>
+      </div>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="재생 위치">
+    <div class="player-controls">
+      <div class="seg" role="group" aria-label="재생 속도">
+        <button type="button" id="slowBtn" aria-pressed="false">0.8x 느리게</button>
+        <button type="button" id="normBtn" aria-pressed="true">1.0x 보통</button>
+      </div>
+      <button type="button" id="loopBtn" class="loop-btn" aria-pressed="false">↻ 반복 듣기</button>
+    </div>
+    <a class="mp3" href="audio/day010.mp3">MP3 파일 직접 열기 (audio/day010.mp3)</a>
+    <audio id="audio" src="audio/day010.mp3" preload="metadata"></audio>
+  </section>
+
+  <section class="card" aria-label="오늘의 대화">
+    <h2 class="sec-h">오늘의 대화 <span>TODAY’S DIALOGUE</span></h2>
+    <div class="turns">
+      <div class="turn left"><span class="role">MOM / DAD</span><div class="bub"><p class="en">Do we have everything for school?</p><p class="ko">학교 갈 준비물 다 챙겼니?</p></div></div>
+      <div class="turn right"><span class="role">KID</span><div class="bub"><p class="en">Let me check. Notebook, pencil, and glue.</p><p class="ko">내가 확인해 볼게. 공책, 연필, 풀.</p></div></div>
+      <div class="turn left"><span class="role">MOM / DAD</span><div class="bub"><p class="en">Don’t forget your gym clothes.</p><p class="ko">체육복도 잊지 마.</p></div></div>
+      <div class="turn right"><span class="role">KID</span><div class="bub"><p class="en">I’ve got them! Everything is ready.</p><p class="ko">챙겼어! 다 준비됐어.</p></div></div>
+    </div>
+  </section>
+
+  <section class="exprs" aria-label="오늘의 핵심 표현">
+    <h2 class="sec-h" style="margin-bottom:10px">오늘의 핵심 표현 <span>KEY EXPRESSIONS</span></h2>
+    <article class="expr"><span class="ex-num">01</span><h3>Let me check.</h3><p class="meaning">내가 확인해 볼게.</p><p class="tip"><b>TIP</b>무언가를 직접 확인하겠다고 할 때 Let me check.라고 해요.</p></article>
+    <article class="expr"><span class="ex-num">02</span><h3>Don’t forget ~</h3><p class="meaning">~을 잊지 마</p><p class="tip"><b>TIP</b>forget은 ‘잊다’예요. Don’t forget 뒤에 잊으면 안 되는 것을 붙여요.</p></article>
+  </section>
+
+  <nav class="daynav" aria-label="날짜 이동">
+    <a class="nav-btn prev" href="day009.html">← 이전 날</a>
+    <a class="nav-btn home" href="index.html">목차</a>
+    <a class="nav-btn next" href="day011.html">다음 날 →</a>
+  </nav>
+</main>
+<footer><b>아빠엄마와 함께하는 우리아이 생활영어 100일</b><br>지은이 우디파파</footer>
+<script>
+(function(){
+  var DAY=010;
+  var a=document.getElementById('audio'), play=document.getElementById('playBtn'),
+      seek=document.getElementById('seek'), cur=document.getElementById('cur'), dur=document.getElementById('dur'),
+      slow=document.getElementById('slowBtn'), norm=document.getElementById('normBtn'), loop=document.getElementById('loopBtn');
+  var rate=1, dragging=false;
+  function fmt(t){ if(!isFinite(t)||t<0)t=0; var m=Math.floor(t/60), s=Math.floor(t%60); return m+':'+(s<10?'0':'')+s; }
+  function paint(){ var d=(isFinite(a.duration)&&a.duration>0)?a.duration:1; var v=parseFloat(seek.value)||0; seek.style.setProperty('--p', Math.min(100, Math.max(0, v/d*100))+'%'); }
+  function icon(){ var p=a.paused; play.classList.toggle('playing', !p); play.setAttribute('aria-label', p?'재생':'일시정지'); }
+  play.addEventListener('click', function(){ if(a.paused){ a.playbackRate=rate; var pr=a.play(); if(pr&&pr.catch)pr.catch(function(){}); } else { a.pause(); } });
+  a.addEventListener('play', function(){ a.playbackRate=rate; icon(); });
+  a.addEventListener('pause', icon);
+  a.addEventListener('loadedmetadata', function(){ if(isFinite(a.duration)){ seek.max=a.duration; dur.textContent=fmt(a.duration); } paint(); });
+  a.addEventListener('timeupdate', function(){ if(!dragging){ seek.value=a.currentTime; cur.textContent=fmt(a.currentTime); paint(); } });
+  a.addEventListener('ended', function(){ if(!a.loop){ cur.textContent=fmt(a.duration); seek.value=a.duration||0; paint(); } });
+  seek.addEventListener('input', function(){ dragging=true; cur.textContent=fmt(parseFloat(seek.value)); paint(); });
+  seek.addEventListener('change', function(){ dragging=false; if(isFinite(a.duration)) a.currentTime=parseFloat(seek.value); });
+  function setRate(r){ rate=r; a.playbackRate=r; slow.setAttribute('aria-pressed', r===0.8?'true':'false'); norm.setAttribute('aria-pressed', r===1?'true':'false'); }
+  slow.addEventListener('click', function(){ setRate(0.8); });
+  norm.addEventListener('click', function(){ setRate(1); });
+  loop.addEventListener('click', function(){ a.loop=!a.loop; loop.classList.toggle('on', a.loop); loop.setAttribute('aria-pressed', a.loop?'true':'false'); });
+  try{ localStorage.setItem('wp_last_day', String(DAY)); }catch(e){}
+  paint();
+})();
+</script>
+</body>
+</html>
